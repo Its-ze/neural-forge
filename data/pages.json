@@ -1,0 +1,119 @@
+[
+  {
+    "repo": "Z-Deck-Web-Flasher",
+    "title": "Z-Deck Web Flasher",
+    "url": "https://its-ze.github.io/Z-Deck-Web-Flasher/",
+    "repoUrl": "https://github.com/Its-ze/Z-Deck-Web-Flasher",
+    "label": "Firmware flasher",
+    "description": "Browser-based public flasher for the ITSZ Z-Deck Firmware Pack.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "nightgrid-cyberdeck",
+    "title": "NightGrid Cyberdeck",
+    "url": "https://its-ze.github.io/nightgrid-cyberdeck/",
+    "repoUrl": "https://github.com/Its-ze/nightgrid-cyberdeck",
+    "label": "Installer page",
+    "description": "Download and release page for the NightGrid dark field-console build.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "WavePilot-SDR",
+    "title": "WavePilot SDR",
+    "url": "https://its-ze.github.io/WavePilot-SDR/",
+    "repoUrl": "https://github.com/Its-ze/WavePilot-SDR",
+    "label": "App download",
+    "description": "Public page for the cross-platform RTL-SDR scanner and listener.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "ITSZ-Studio",
+    "title": "ITSZ Studio",
+    "url": "https://its-ze.github.io/ITSZ-Studio/",
+    "repoUrl": "https://github.com/Its-ze/ITSZ-Studio",
+    "label": "Download page",
+    "description": "Release page for the ITSZ Studio photo viewer and editor.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "tdeck-cyberdeck",
+    "title": "Tdeck Cyberdeck",
+    "url": "https://its-ze.github.io/tdeck-cyberdeck/",
+    "repoUrl": "https://github.com/Its-ze/tdeck-cyberdeck",
+    "label": "GitHub Pages",
+    "description": "Public T-Deck Cyberdeck T-Dongle control-unit flasher and deck metadata.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "roadlens-scout",
+    "title": "Roadlens Scout",
+    "url": "https://its-ze.github.io/roadlens-scout/",
+    "repoUrl": "https://github.com/Its-ze/roadlens-scout",
+    "label": "GitHub Pages",
+    "description": "RoadLens Scout ESP32 sensor flasher and Android signal mapping app.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "faceloom",
+    "title": "Faceloom",
+    "url": "https://its-ze.github.io/faceloom/",
+    "repoUrl": "https://github.com/Its-ze/faceloom",
+    "label": "GitHub Pages",
+    "description": "Local face clustering and photo sorting for large personal image libraries.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "tabforge-cyberdeck",
+    "title": "Tabforge Cyberdeck",
+    "url": "https://its-ze.github.io/tabforge-cyberdeck/",
+    "repoUrl": "https://github.com/Its-ze/tabforge-cyberdeck",
+    "label": "GitHub Pages",
+    "description": "M5Stack Tab5 cyberdeck for C6L Meshtastic, MeshCore, T-Deck, IR, mic, and OTA updates.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "mobile-base-imager",
+    "title": "Mobile Base Imager",
+    "url": "https://its-ze.github.io/mobile-base-imager/",
+    "repoUrl": "https://github.com/Its-ze/mobile-base-imager",
+    "label": "GitHub Pages",
+    "description": "Safe native Windows and Linux SD card formatter and flasher for Mobile Base and Raspberry Pi images",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "tdongle-usb-adapter",
+    "title": "Tdongle Usb Adapter",
+    "url": "https://its-ze.github.io/tdongle-usb-adapter/",
+    "repoUrl": "https://github.com/Its-ze/tdongle-usb-adapter",
+    "label": "GitHub Pages",
+    "description": "VoidLink T-Dongle USB NCM virtual adapter firmware and deck installer.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "neural-forge",
+    "title": "Neural Forge",
+    "url": "https://its-ze.github.io/neural-forge/",
+    "repoUrl": "https://github.com/Its-ze/neural-forge",
+    "label": "GitHub Pages",
+    "description": "Archived Neural Forge neural-network evolution playground",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "quiltforge",
+    "title": "Quiltforge",
+    "url": "https://its-ze.github.io/quiltforge/",
+    "repoUrl": "https://github.com/Its-ze/quiltforge",
+    "label": "GitHub Pages",
+    "description": "Offline Windows studio that turns photos into paintable barn quilt patterns.",
+    "status": "Live GitHub Pages"
+  },
+  {
+    "repo": "itsolutionsdigital.github.io",
+    "title": "Itsolutionsdigital",
+    "url": "https://itsolutions.digital/",
+    "repoUrl": "https://github.com/Its-ze/itsolutionsdigital.github.io",
+    "label": "Custom domain",
+    "description": "Public site for Itsolutionsdigital.",
+    "status": "GitHub Pages custom domain"
+  }
+]

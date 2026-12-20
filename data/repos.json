@@ -1,0 +1,233 @@
+[
+  {
+    "name": "Its-ze.github.io",
+    "html_url": "https://github.com/Its-ze/Its-ze.github.io",
+    "description": "Public GitHub Pages hub for Its-ze projects and activity.",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-09-26T16:21:52Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "roadlens-scout",
+    "html_url": "https://github.com/Its-ze/roadlens-scout",
+    "description": "RoadLens Scout ESP32 sensor flasher and Android signal mapping app.",
+    "language": "TypeScript",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "updated_at": "2026-09-26T10:18:10Z",
+    "homepage": "https://Its-ze.github.io/roadlens-scout/",
+    "topics": []
+  },
+  {
+    "name": "tabforge-cyberdeck",
+    "html_url": "https://github.com/Its-ze/tabforge-cyberdeck",
+    "description": "M5Stack Tab5 cyberdeck for C6L Meshtastic, MeshCore, T-Deck, IR, mic, and OTA updates.",
+    "language": "C",
+    "stargazers_count": 2,
+    "forks_count": 0,
+    "updated_at": "2026-09-01T20:42:56Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "Z-Deck-Web-Flasher",
+    "html_url": "https://github.com/Its-ze/Z-Deck-Web-Flasher",
+    "description": "Public browser flasher for the ITSZ Z-Deck Firmware Pack.",
+    "language": "HTML",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-08-30T04:46:22Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "ITSZ-Studio",
+    "html_url": "https://github.com/Its-ze/ITSZ-Studio",
+    "description": "ITSZ's Studio photo viewer and editor.",
+    "language": "JavaScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-08-30T04:45:44Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "WavePilot-SDR",
+    "html_url": "https://github.com/Its-ze/WavePilot-SDR",
+    "description": "Cross-platform RTL-SDR scanner and live listener for Windows and Linux",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-08-30T04:45:36Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "quiltforge",
+    "html_url": "https://github.com/Its-ze/quiltforge",
+    "description": "Offline Windows studio that turns photos into paintable barn quilt patterns.",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-08-20T17:40:39Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "nightgrid-cyberdeck",
+    "html_url": "https://github.com/Its-ze/nightgrid-cyberdeck",
+    "description": "NightGrid Cyberdeck: a dark Linux and Windows USB field console for Heltec V3, GPS modules, Raspberry Pi Picos, and serial devices.",
+    "language": "TypeScript",
+    "stargazers_count": 1,
+    "forks_count": 0,
+    "updated_at": "2026-07-23T23:02:50Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "neural-forge",
+    "html_url": "https://github.com/Its-ze/neural-forge",
+    "description": "Archived Neural Forge neural-network evolution playground",
+    "language": "TypeScript",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-07-23T22:40:25Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "mobile-base-imager",
+    "html_url": "https://github.com/Its-ze/mobile-base-imager",
+    "description": "Safe native Windows and Linux SD card formatter and flasher for Mobile Base and Raspberry Pi images",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-07-19T06:23:22Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "TabOS",
+    "html_url": "https://github.com/Its-ze/TabOS",
+    "description": "Touch-first field OS firmware for M5Stack Tab5.",
+    "language": "C++",
+    "stargazers_count": 3,
+    "forks_count": 0,
+    "updated_at": "2026-07-19T05:04:06Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "poseidon",
+    "html_url": "https://github.com/Its-ze/poseidon",
+    "description": "80+ feature pentesting firmware for M5Stack Cardputer-Adv. WiFi, BLE, sub-GHz (CC1101), 2.4GHz (nRF24), LoRa (SX1262), IR, BadUSB, DHCP attacks, WPAD, MouseJack, BLE spam, signal replay, 6 themes. Supports LoRa-GNSS + Hydra RF hats + ESP32-C5 companion.",
+    "language": "C",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-07-15T05:21:43Z",
+    "homepage": "https://github.com/GeneralDussDuss/poseidon/releases/latest",
+    "topics": []
+  },
+  {
+    "name": "faceloom",
+    "html_url": "https://github.com/Its-ze/faceloom",
+    "description": "Local face clustering and photo sorting for large personal image libraries.",
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-06-24T04:50:38Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "tdongle-usb-adapter",
+    "html_url": "https://github.com/Its-ze/tdongle-usb-adapter",
+    "description": "VoidLink T-Dongle USB NCM virtual adapter firmware and deck installer.",
+    "language": "C",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-06-23T04:05:02Z",
+    "homepage": "https://its-ze.github.io/tdongle-usb-adapter/",
+    "topics": []
+  },
+  {
+    "name": "tdeck-cyberdeck",
+    "html_url": "https://github.com/Its-ze/tdeck-cyberdeck",
+    "description": "Public T-Deck Cyberdeck T-Dongle control-unit flasher and deck metadata.",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-06-18T14:42:37Z",
+    "homepage": "https://its-ze.github.io/tdeck-cyberdeck/",
+    "topics": []
+  },
+  {
+    "name": "wifipineapplepager",
+    "html_url": "https://github.com/Its-ze/wifipineapplepager",
+    "description": "Collection of WiFi Pineapple Pager Repositories",
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2026-02-15T01:00:11Z",
+    "homepage": "https://hak5.org/pager",
+    "topics": []
+  },
+  {
+    "name": "FunandG",
+    "html_url": "https://github.com/Its-ze/FunandG",
+    "description": null,
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2025-12-24T04:58:37Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "Game-Peaces",
+    "html_url": "https://github.com/Its-ze/Game-Peaces",
+    "description": null,
+    "language": null,
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2025-07-18T23:39:24Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "itsolutionsdigital.github.io",
+    "html_url": "https://github.com/Its-ze/itsolutionsdigital.github.io",
+    "description": null,
+    "language": "HTML",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2025-07-13T03:22:34Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "MetaScrub",
+    "html_url": "https://github.com/Its-ze/MetaScrub",
+    "description": null,
+    "language": "Python",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2025-06-28T21:57:38Z",
+    "homepage": null,
+    "topics": []
+  },
+  {
+    "name": "obsidian_encryptor",
+    "html_url": "https://github.com/Its-ze/obsidian_encryptor",
+    "description": null,
+    "language": "Shell",
+    "stargazers_count": 0,
+    "forks_count": 0,
+    "updated_at": "2025-06-28T19:38:31Z",
+    "homepage": null,
+    "topics": []
+  }
+]
